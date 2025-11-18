@@ -3,15 +3,7 @@
 Bem-vindo à wiki! Aqui estão reunidas as informações mais importantes para os processos de garantia de qualidade, ferramentas, boas práticas e documentações essenciais para o trabalho da equipe.
 
 ## Equipe
- ## Head
-  1. Anselmo Oliveira
- ## Mentor(a)
-  1. Vitão;
-  2. Isaac
- ## Juninhos(as)
-  1. Ellen;
-  2. Scheila;
-  3. Diego
+- [Time](./processos-de-qualidade.md)
 
 ## Estrutura
 
