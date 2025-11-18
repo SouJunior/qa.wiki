@@ -3,7 +3,7 @@
 Bem-vindo à wiki! Aqui estão reunidas as informações mais importantes para os processos de garantia de qualidade, ferramentas, boas práticas e documentações essenciais para o trabalho da equipe.
 
 ## Equipe
-- [Time](./processos-de-qualidade.md)
+- [Time](https://github.com/SouJunior/qa/wiki/Time)
 
 ## Estrutura
 
