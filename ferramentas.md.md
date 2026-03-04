@@ -21,6 +21,12 @@ Devem conter:
 - Ambiente
 - Identificação do cenário
 
+FireShot - É uma extensão do Chrome e é boa para print da tela inteira.
+https://chromewebstore.google.com/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg?hl=pt-BR
+
+Lightshot - É para instalar e é bom para prints rápidos de área específica de fácil evidência de pontos específicos.
+https://app.prntscr.com/pt-br/index.html
+
 ---
 
 ### 2.2 Vídeos
@@ -33,6 +39,9 @@ Recomendados principalmente para:
 
 Devem permitir reprodução clara do cenário executado.
 
+Jam - É uma extensão do Chrome e é boa para evidência em vídeo.
+https://jam.dev/?gad_source=1&gad_campaignid=17205586519&gbraid=0AAAAAoju0xFS2WPq7vBHBeplcV4ZkG7lQ&gclid=CjwKCAiAzZ_NBhAEEiwAMtqKy0GsVPSGXJIGHqo0RBXraL5HJRNVWEYblvKm7z7RbBtSo-xCTnCyIhoCzrsQAvD_BwE
+
 ---
 
 ### 2.3 Logs
@@ -43,7 +52,7 @@ Aplicação:
 
 - Testes de integração com API
 - Debug de falhas
-- Validação de retorno backend
+- Validação de retorno do backend
 - Investigação de erros
 
 ---
