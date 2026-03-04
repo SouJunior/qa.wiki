@@ -4,11 +4,11 @@
 
 ## Mentor
    
-   #Isaac Meneguini
-   #Tailiny Pereira
-   #Gustavo Henrique
-   #Jessica Silva
-   #Dorivaldo Ngoma
+   # Isaac Meneguini
+   # Tailiny Pereira
+   # Gustavo Henrique
+   # Jessica Silva
+   # Dorivaldo Ngoma
 
 ## Junior
 
