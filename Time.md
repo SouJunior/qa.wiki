@@ -1,8 +1,8 @@
-## Head
+# Head
 
    ### Anselmo Nunes de Oliveira
 
-## Mentor
+# Mentor
    
    ### Isaac Meneguini
    ### Tailiny Pereira
@@ -10,7 +10,7 @@
    ### Jessica Silva
    ### Dorivaldo Ngoma
 
-## Junior
+# Junior
 
    ### Ellen Simonini
    ### Scheila Fantinel
