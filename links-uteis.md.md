@@ -1,8 +1,7 @@
 # Links Úteis
 
 ## 1. Shift Left Testing
-- https://martinfowler.com/articles/shift-left-testing.html
-- https://www.atlassian.com/continuous-delivery/software-testing/shift-left-testing
+- https://www.ibm.com/br-pt/think/topics/shift-left-testing
 
 ---
 
