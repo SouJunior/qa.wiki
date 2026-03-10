@@ -15,8 +15,9 @@
    ### Ellen Simonini
    ### Scheila Fantinel
    ### Lincoln Teodoro Barbosa
-   ### Maria Eduarda Barbosa Pinto
    ### Bruno Barbosa De Souza
    ### Diego Messias Ferreira
    ### Rodrigo Lucio
-
+   ### Douglas Antonio Miranda Dias
+   ### Milene Jaqueline de Azevedo Gomes
+   ### Luiz Henrique Ferlin
